@@ -30,6 +30,6 @@ Los profesores encargados de impartir los módulos son:
 - **Aplicaciones Web:** Sergio Laguna.
 - **Seguridad Informática:** Imma Pradillo.
 - **Servicios en Red:** Enrique Galduf.
-- **Programación:** Pilar.
+- **Programación:** Pilar Perelló.
 - **Digitalización:** Toni Gómez.
 - **Proyecto Intermodular:** Raúl.
