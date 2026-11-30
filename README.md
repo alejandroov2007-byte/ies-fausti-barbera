@@ -15,7 +15,7 @@ Aquí encontrarás los materiales de las diferentes asignaturas, organizados en 
 -  **Proyecto Intermodular**
 
 
-## 👨‍🏫 Docentes
+## Docentes
 
 Los profesores encargados de impartir los módulos son:
 
