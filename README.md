@@ -18,7 +18,7 @@ Aquí encontrarás los materiales de las diferentes asignaturas, organizados en 
 -  **Seguridad Informática**
 -  **Servicios en Red**
 -  **Aplicaciones Ofimáticas**
--  **Digitalización**
+-  **Programación**
 -  **Proyecto Intermodular**
 
 
@@ -30,6 +30,6 @@ Los profesores encargados de impartir los módulos son:
 - **Aplicaciones Web:** Sergio Laguna.
 - **Seguridad Informática:** Imma Pradillo.
 - **Servicios en Red:** Enrique Galduf.
-- **Aplicaciones Ofimáticas:** Toni Gómez.
+- **Programación:** Pilar.
 - **Digitalización:** Toni Gómez.
 - **Proyecto Intermodular:** Raúl.
