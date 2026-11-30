@@ -1,5 +1,5 @@
-Enrique Galduf
+Imma Pradillo
 
-En este módulo aprendemos a configurar servicios en máquinas virtuales
+En este módulo aprendemos sobre la seguridad física y informática
 
 2º SMR
