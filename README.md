@@ -20,6 +20,8 @@ Aquí encontrarás los materiales de las diferentes asignaturas, organizados en 
 -  **Aplicaciones Ofimáticas**
 -  **Programación**
 -  **Proyecto Intermodular**
+-  **Sostenibilidad aplicacada al sistema productivo**
+-  **Digitalización aplciada al sistema productivo**
 
 
 ## Docentes
@@ -33,3 +35,5 @@ Los profesores encargados de impartir los módulos son:
 - **Programación:** Pilar Perelló.
 - **Digitalización:** Toni Gómez.
 - **Proyecto Intermodular:** Raúl.
+- **Sostenibilidad aplicacada al sistema productivo:** Borja Mantecón.
+- **Digitalización aplciada al sistema productivo:** Toni Gómez.
