@@ -1,3 +1,13 @@
+<div align="center">
+
+![Logo IES Fausti Barberà](logo.jpg)
+
+# 🏫 IES Fausti Barberà
+
+</div>
+
+
+
 # IES Fausti Barberà
 ## Repositorio de 2.º SMR
 
